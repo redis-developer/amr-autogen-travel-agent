@@ -1,6 +1,6 @@
-# 🌍 Autogen Travel Concierge 
+# 🌍 Redis Travel Concierge Demo with Agent Framework & Azure Managed Redis
 
-A sophisticated AI travel planning assistant showcasing AutoGen's advanced memory capabilities with dual-layer memory architecture: Redis-backed chat history and Mem0 based long term memory that remembers user preferences.
+A sophisticated AI travel planning assistant showcasing Agent Framework's advanced memory capabilities with dual-layer memory architecture: Redis-backed chat history and Mem0 based long term memory that remembers user preferences.
 
 ## 🧠 What's included?
 
@@ -17,22 +17,25 @@ A sophisticated AI travel planning assistant showcasing AutoGen's advanced memor
 ### Step 1: Get Your API Keys
 You'll need three API keys:
 - **OpenAI API Key**: Get from [platform.openai.com](https://platform.openai.com/api-keys)
-- **Tavily API Key**: Get from [tavily.com](https://tavily.com) (free tier available)  
+- **Tavily API Key**: Get from [tavily.com](https://tavily.com) (free tier available) 
+    - **Azure AI Search** is also a valid option.   
 - **Redis URL**: See step two
 
 ### Step 2: Set Up Redis
-You have 3 options for Redis:
+There are multiple ways to run this demo using Redis: Azure Managed Redis (recommended), local Redis with Docker, or Redis Cloud.
 
-#### Option A: Local Redis with Docker**
+#### Azure Managed Redis
+Here's a quickstart guide to create Azure Managed Redis: https://learn.microsoft.com/en-us/azure/redis/quickstart-create-managed-redis
+
+
+#### Local Redis with Docker**
 ```bash
 docker run --name redis -p 6379:6379 -d redis:8.0.3
 ```
 
-#### Option B: Redis Cloud
+#### Redis Cloud
 Get a free db [here](https://redis.io/cloud).
 
-#### Option C: Azure Managed Redis
-Here's a quickstart guide to create Azure Managed Redis for as low as $12 monthly: https://learn.microsoft.com/en-us/azure/redis/quickstart-create-managed-redis
 
 ### Step 3: Setup the Project
 ```bash
